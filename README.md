@@ -153,5 +153,3 @@ sudo systemctl status discord-bumper.service
 # View live logs
 journalctl -u discord-bumper.service -f
 ```
-
-## 🤝 Contributing

@@ -1,0 +1,14 @@
+{
+    "user_token": "YOUR_USER_TOKEN_HERE",
+    "channel_id": 123456789012345678,
+    "bots": [
+        {
+            "name": "Disboard",
+            "id": 302050872383242240
+        },
+        {
+            "name": "OtherBot",
+            "id": 987654321098765432
+        }
+    ]
+}

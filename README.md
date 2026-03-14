@@ -1,6 +1,6 @@
 # 🚀 Discord Multi-Bot Auto Bumper
 
-## Beschreibung
+## Description
 
 A lightweight, stealthy, and robust Python script designed to automate `/bump` commands for multiple Discord bots (e.g., Disboard, ServerMate) simultaneously.
 
